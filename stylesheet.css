@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-style: cursive;
+    background-color: slateblue;
+}
+
+.container {
+    background-color: white;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    overflow: hidden;
+}
+
+.month-name {
+    margin: 0;
+    color: white;
+    background-color: orangered;
+    font-size: 30px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.day-name {
+    font-size: 25px;
+    color: darkgray;
+    font-style: italic;
+}
+
+.day-number {
+    font-size: 80px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.year {
+    margin: 20px 0;
+    font-size: 30px;
+    font-weight: 500;
+    color: rgb(128, 119, 119)
+}
